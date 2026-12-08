@@ -1,0 +1,10 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: bigusbdac
+Description: SiS 315 USB-VGA adapter (0711:0900) as a DAC
+Version: 1.0.0
+Libs: -L${libdir} -lbigusbdac -lm
+Cflags: -I${includedir}

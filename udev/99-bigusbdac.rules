@@ -1,0 +1,3 @@
+# SiS 315 USB-VGA adapter (0711:0900)
+KERNEL=="sisusbvga[0-9]*", MODE="0660", GROUP="video", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="0711", ATTR{idProduct}=="0900", MODE="0660", GROUP="video", TAG+="uaccess"
